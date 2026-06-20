@@ -1,0 +1,36 @@
+:root {
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, monospace;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #111;
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.4), transparent 24%),
+    radial-gradient(circle at bottom right, rgba(255, 179, 0, 0.12), transparent 28%),
+    #e5d5ba;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-transform: uppercase;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  padding: 32px 20px 48px;
+}
+
+button,
+a,
+textarea {
+  font: inherit;
+}
+
+#root {
+  width: 100%;
+}
